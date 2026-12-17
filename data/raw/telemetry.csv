@@ -1,0 +1,17 @@
+timestamp,node_id,workload_type,container_name,node_cpu_percent,node_memory_percent,container_cpu_percent,container_memory_mb
+2026-12-17T06:08:17.434116+00:00,node-01,cpu_intensive,wattwise-cpu-worker,11.98,19.32,99.97,4.42
+2026-12-17T06:08:22.556090+00:00,node-01,cpu_intensive,wattwise-cpu-worker,11.93,19.37,99.98,4.42
+2026-12-17T06:08:27.712593+00:00,node-01,cpu_intensive,wattwise-cpu-worker,11.35,19.38,99.96,4.42
+2026-12-17T06:08:32.863749+00:00,node-01,cpu_intensive,wattwise-cpu-worker,11.03,19.69,99.97,4.26
+2026-12-17T06:08:38.016760+00:00,node-01,cpu_intensive,wattwise-cpu-worker,10.83,19.6,99.99,4.26
+2026-12-17T06:08:43.117590+00:00,node-01,cpu_intensive,wattwise-cpu-worker,11.11,19.63,99.98,4.26
+2026-12-17T06:08:48.192217+00:00,node-01,cpu_intensive,wattwise-cpu-worker,10.94,19.67,99.98,4.26
+2026-12-17T06:09:24.934131+00:00,node-01,memory_intensive,wattwise-memory-worker,12.45,19.39,,
+2026-12-17T06:09:30.120612+00:00,node-01,memory_intensive,wattwise-memory-worker,10.99,19.4,,
+2026-12-17T06:09:35.237703+00:00,node-01,memory_intensive,wattwise-memory-worker,10.79,19.45,,
+2026-12-17T06:09:40.362425+00:00,node-01,memory_intensive,wattwise-memory-worker,10.1,19.35,,
+2026-12-17T06:09:45.447399+00:00,node-01,memory_intensive,wattwise-memory-worker,10.47,19.45,,
+2026-12-17T06:09:50.581811+00:00,node-01,memory_intensive,wattwise-memory-worker,10.08,19.4,,
+2026-12-17T06:09:55.730904+00:00,node-01,memory_intensive,wattwise-memory-worker,10.34,19.46,,
+2026-12-17T06:10:00.878099+00:00,node-01,memory_intensive,wattwise-memory-worker,9.98,19.46,,
+2026-12-17T06:10:06.016737+00:00,node-01,memory_intensive,wattwise-memory-worker,10.44,19.45,,
